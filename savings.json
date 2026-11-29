@@ -1,11 +1,5 @@
 {
   "goal": 2000000,
   "monthly_target": 6000,
-  "deposits": [
-    {
-      "id": "2026-11-29-54414585",
-      "date": "2026-11-29",
-      "amount": 6000
-    }
-  ]
+  "deposits": []
 }
