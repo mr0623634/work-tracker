@@ -70,8 +70,8 @@
     "hours": 12
   },
   "2026-12-05": {
-    "worked": true,
-    "shift": "day",
-    "hours": 12
+    "worked": false,
+    "shift": null,
+    "hours": null
   }
 }
