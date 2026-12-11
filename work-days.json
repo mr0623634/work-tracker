@@ -98,5 +98,10 @@
     "worked": true,
     "shift": "night",
     "hours": 12
+  },
+  "2026-12-11": {
+    "worked": false,
+    "shift": null,
+    "hours": null
   }
 }
