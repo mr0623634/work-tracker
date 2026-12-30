@@ -193,5 +193,10 @@
     "worked": true,
     "shift": "day",
     "hours": 12
+  },
+  "2026-12-30": {
+    "worked": true,
+    "shift": "day",
+    "hours": 12
   }
 }
